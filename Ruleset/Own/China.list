@@ -8,19 +8,19 @@
 # USER-AGENT: 68
 # PROCESS-NAME: 47
 # TOTAL: 127685
-# UPDATED: 2026-11-30 04:18:55
+# UPDATED: 2026-11-30 15:45:27
 
 #########################################
 # Sukka's Ruleset - LAN
-# Last Updated: 2026-08-05T12:33:04.538Z
+# Last Updated: 2026-11-30T09:44:05.973Z
 # Size: 50
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file includes rules for LAN DOMAIN and reserved TLDs.
-# $content-hash-v1$:wwd8KNRkyOkoZafVWZ8ujSXwLXKWA1-mfAtFs-3Jnkk$
-DOMAIN,7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
+# $content-hash-v1$:nVpX_h0nIyzL5MsuCF2i1KBR5cvjteT_PmImAu9CVzk$
+DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,home
 DOMAIN-SUFFIX,local
@@ -73,10 +73,10 @@ DOMAIN,setmeup.arubanetworks.com
 ################## EOF ##################
 ############################################################# 这是第一条分割线 #############################################################
 # Sukka's Ruleset - Direct Rules
-# Last Updated: 2026-08-29T18:37:13.404Z
+# Last Updated: 2026-11-30T09:44:05.969Z
 # Size: 224
 # This file contains domains and process that should not be proxied.
-# $content-hash-v1$:cHGPw28cUlHeJPPagi8Xu_fFZ8zOSPij9yiiZy5La3M$
+# $content-hash-v1$:k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU$
 DOMAIN-SUFFIX,m2m
 DOMAIN-SUFFIX,bogon
 DOMAIN-SUFFIX,msg.vg
@@ -249,10 +249,9 @@ PROCESS-NAME,Logi Options
 PROCESS-NAME,Logi Options Daemon
 ############################################################# 这是第二条分割线 #############################################################
 # Sukka's Ruleset - Domestic Domains
-# Last Updated: 2026-11-13T09:34:28.808Z
 # Size: 876
 # This file contains known addresses that are avaliable in the Mainland China.
-# $content-hash-v1$:N_pdVXp8iyfQrUnc5h51pGhpsRxOaznwpIfGTXJ5iAY$
+# $content-hash-v1$:ZLykE6Hjpu7zGfZCQzo25eWkRFvvPX-niwvZcjqoJk0$
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -1129,12 +1128,12 @@ USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 ############################################################# 这是第三条分割线 #############################################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-11-30T05:51:43.569Z
+# Last Updated: 2026-11-30T09:44:06.110Z
 # Size: 3889
 # License: CC BY-SA 2.0
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
-# $content-hash-v1$:eivtSrosJPLzZaPk8Z0eCKyRXQqxu0X5OpNRRuiq8uk$
+# $content-hash-v1$:9Zj3F0vPJDXy3pT2CK02Fo_pNaUrdkHYpOkldaWezJk$
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
