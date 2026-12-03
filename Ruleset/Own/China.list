@@ -3,12 +3,12 @@
 # DOMAIN-SUFFIX: 110728
 # DOMAIN-KEYWORD: 36
 # IP-ASN: 1
-# IP-CIDR: 12140
+# IP-CIDR: 12142
 # IP-CIDR6: 4312
 # USER-AGENT: 68
 # PROCESS-NAME: 47
-# TOTAL: 127675
-# UPDATED: 2026-12-01 09:41:34
+# TOTAL: 127677
+# UPDATED: 2026-12-02 09:56:19
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -1128,12 +1128,12 @@ USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 ############################################################# 这是第三条分割线 #############################################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-01T14:04:21.646Z
-# Size: 3879
+# Last Updated: 2026-12-02T11:55:11.876Z
+# Size: 3881
 # License: CC BY-SA 2.0
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
-# $content-hash-v1$:sW4SgdAxQKQ9tw8CnKQQ-HPpbg0gN7-zY5aWWHNij1c$
+# $content-hash-v1$:htvUWBygkPdugWuBo3V9bprPzVMHwRRIZ_8AyrSVvcs$
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -2566,6 +2566,7 @@ IP-CIDR,106.230.0.0/16
 IP-CIDR,107.148.6.0/24
 IP-CIDR,107.151.212.0/24
 IP-CIDR,107.190.229.0/24
+IP-CIDR,108.165.28.0/22
 IP-CIDR,109.244.0.0/16
 IP-CIDR,110.6.0.0/15
 IP-CIDR,110.16.0.0/14
@@ -3474,6 +3475,7 @@ IP-CIDR,122.248.56.0/22
 IP-CIDR,123.4.0.0/14
 IP-CIDR,123.8.0.0/13
 IP-CIDR,123.49.192.0/23
+IP-CIDR,123.49.195.0/24
 IP-CIDR,123.49.231.0/24
 IP-CIDR,123.49.240.0/24
 IP-CIDR,123.49.242.0/23
