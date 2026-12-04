@@ -1,14 +1,14 @@
 # NAME: China
-# DOMAIN: 343
-# DOMAIN-SUFFIX: 110728
+# DOMAIN: 344
+# DOMAIN-SUFFIX: 110730
 # DOMAIN-KEYWORD: 36
 # IP-ASN: 1
-# IP-CIDR: 12142
+# IP-CIDR: 12143
 # IP-CIDR6: 4312
 # USER-AGENT: 68
 # PROCESS-NAME: 47
-# TOTAL: 127677
-# UPDATED: 2026-12-02 09:56:19
+# TOTAL: 127681
+# UPDATED: 2026-12-03 14:52:20
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -249,9 +249,10 @@ PROCESS-NAME,Logi Options
 PROCESS-NAME,Logi Options Daemon
 ############################################################# 这是第二条分割线 #############################################################
 # Sukka's Ruleset - Domestic Domains
-# Size: 876
+# Last Updated: 2026-12-03T09:04:02.344Z
+# Size: 879
 # This file contains known addresses that are avaliable in the Mainland China.
-# $content-hash-v1$:ZLykE6Hjpu7zGfZCQzo25eWkRFvvPX-niwvZcjqoJk0$
+# $content-hash-v1$:feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw$
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -618,6 +619,7 @@ DOMAIN-SUFFIX,feizhu.com
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,futunn.com
 DOMAIN-SUFFIX,gdtimg.com
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,guancha.cn
 DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,haosou.com
@@ -1028,6 +1030,7 @@ DOMAIN-SUFFIX,oppomobile.com
 DOMAIN-SUFFIX,qyerstatic.com
 DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN,res.viayoo.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,tianyancha.com
 DOMAIN-SUFFIX,toutiaoimg.com
@@ -1121,6 +1124,7 @@ DOMAIN,gstore.val.manlaxy.com
 DOMAIN,media.cdn.queniuqe.com
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
 DOMAIN-WILDCARD,qhimgs?.com
 USER-AGENT,%E4%BC%98%E9%85%B7*
@@ -1128,12 +1132,12 @@ USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 ############################################################# 这是第三条分割线 #############################################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-02T11:55:11.876Z
-# Size: 3881
+# Last Updated: 2026-12-03T18:48:01.411Z
+# Size: 3882
 # License: CC BY-SA 2.0
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
-# $content-hash-v1$:htvUWBygkPdugWuBo3V9bprPzVMHwRRIZ_8AyrSVvcs$
+# $content-hash-v1$:0J4LU6O78odYhxXK_Uc6gL5sgnmtKB8XCcfxc-CVDLY$
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -3836,6 +3840,7 @@ IP-CIDR,163.204.0.0/16
 IP-CIDR,163.227.40.0/23
 IP-CIDR,163.228.0.0/16
 IP-CIDR,163.244.246.0/24
+IP-CIDR,165.99.4.0/24
 IP-CIDR,165.101.70.0/24
 IP-CIDR,166.111.0.0/16
 IP-CIDR,167.139.0.0/16
