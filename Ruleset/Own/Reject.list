@@ -1,13 +1,13 @@
 # NAME: Reject
 # AND: 1
-# DOMAIN: 1333
-# DOMAIN-SUFFIX: 6529
+# DOMAIN: 1332
+# DOMAIN-SUFFIX: 6528
 # DOMAIN-KEYWORD: 163
 # IP-CIDR: 72
 # IP-CIDR6: 4
 # URL-REGEX: 3
-# TOTAL: 8105
-# UPDATED: 2026-12-03 14:52:20
+# TOTAL: 8103
+# UPDATED: 2026-12-04 15:42:43
 
 # 2024-08-14 16:05
 # ======= A ======= #
@@ -1498,8 +1498,8 @@ DOMAIN,track.tenjin.io
 ############################################################# 这是第四条分割线 #############################################################
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-11-30T11:18:09.178Z
-# Size: 373
+# Last Updated: 2026-12-04T10:54:50.473Z
+# Size: 371
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -1529,7 +1529,7 @@ DOMAIN,track.tenjin.io
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-cookies.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
-# $content-hash-v1$:_kRj96_KQpeFvDnPGAmWiv60VZlVT3cUjmJ1oK5-jQ0$
+# $content-hash-v1$:u03yVr4ktHCMOR4podtoXQ0HYOJVOeJZGm80BILrtK0$
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
 DOMAIN-SUFFIX,api.bz
@@ -1592,7 +1592,6 @@ DOMAIN-SUFFIX,lambda-ix.net
 DOMAIN-SUFFIX,net.mydays.de
 DOMAIN-SUFFIX,newzgames.com
 DOMAIN-SUFFIX,notifysrv.com
-DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,thecodeil.com
 DOMAIN-SUFFIX,bright-sdk.com
 DOMAIN-SUFFIX,brightdata.com
@@ -1600,7 +1599,6 @@ DOMAIN,dns.wechat.com
 DOMAIN,dns2.q2cdn.com
 DOMAIN,log.mmstat.com
 DOMAIN-SUFFIX,mynextphone.io
-DOMAIN,tp2p.kg.qq.com
 DOMAIN-SUFFIX,wakuwaku.ne.jp
 DOMAIN-SUFFIX,cnzz.mmstat.com
 DOMAIN,js.iterable.com

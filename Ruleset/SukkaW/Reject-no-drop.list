@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Reject No Drop
-# Last Updated: 2026-11-30T09:44:05.925Z
-# Size: 46
+# Last Updated: 2026-12-04T10:54:50.817Z
+# Size: 52
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file This file contains rules for domain should be used with REJECT-NO-DROP policy.
 #
-# $content-hash-v1$:WiqhFHU1LfJ6f2ICq0FrAiJKbIFl7oz8Fnq6U0qD_S4$
+# $content-hash-v1$:6d3SG-PHhl1EYy4FUBGzOh61_imdvQoeDW0G93PcfTA$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,bvmlt.top
@@ -22,6 +22,7 @@ DOMAIN-SUFFIX,bsccdn.net
 DOMAIN-SUFFIX,p2p.qq.com
 DOMAIN-SUFFIX,ppio.cloud
 DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,yirujs.com
 DOMAIN-SUFFIX,saxysec.com
 DOMAIN-SUFFIX,yfcloud.com
 DOMAIN-SUFFIX,kuiniuca.com
@@ -30,6 +31,7 @@ DOMAIN-SUFFIX,pkoplink.com
 DOMAIN-SUFFIX,cdnnodedns.cn
 DOMAIN-SUFFIX,p2ptun.qq.com
 DOMAIN-SUFFIX,tianwenca.com
+DOMAIN-SUFFIX,tp2p.kg.qq.com
 DOMAIN-SUFFIX,mountaintoys.cn
 DOMAIN-SUFFIX,nexusedgeio.com
 DOMAIN-SUFFIX,onethingpcs.com
@@ -38,7 +40,11 @@ DOMAIN-SUFFIX,ietheivaicai.com
 DOMAIN,stun.douyucdn.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN,stun1.douyucdn.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
 DOMAIN-SUFFIX,p2plog.douyucdn.cn
+DOMAIN-SUFFIX,stun.qqlive.qq.com
+DOMAIN-SUFFIX,p2pvod-ws.douyucdn.cn
+DOMAIN-SUFFIX,p2p.tracker.tv.sohu.com
 DOMAIN-SUFFIX,p2perrorlog.douyucdn.cn
 DOMAIN-SUFFIX,p2pupdate.gamedl.qq.com
 DOMAIN-SUFFIX,p2pupgrade.gamedl.qq.com
