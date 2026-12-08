@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Reject Non-IP
-# Last Updated: 2026-12-04T10:54:50.473Z
-# Size: 371
+# Last Updated: 2026-12-08T07:48:19.327Z
+# Size: 378
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,7 +34,7 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:u03yVr4ktHCMOR4podtoXQ0HYOJVOeJZGm80BILrtK0$
+# $content-hash-v1$:DOBUJmVSh8xWRF9QYAhWhI3oUBqHg6zkqS1pDi7LNWk$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,data
@@ -308,6 +308,13 @@ DOMAIN-KEYWORD,load.tracking.
 DOMAIN-KEYWORD,-mktg.vodafone.com
 DOMAIN-KEYWORD,-business.vodafone.com
 DOMAIN-KEYWORD,-ss.checkoutera.com
+DOMAIN-KEYWORD,thegreatesthits.
+DOMAIN-KEYWORD,load.gtm.
+DOMAIN-KEYWORD,load.sgtm.
+DOMAIN-KEYWORD,load.ss.
+DOMAIN-KEYWORD,load.sst.
+DOMAIN-KEYWORD,load.ssgtm.
+DOMAIN-KEYWORD,load.stape.
 DOMAIN-KEYWORD,wxsnsdy
 DOMAIN-KEYWORD,-fin.meituan.com
 DOMAIN-KEYWORD,adwords
