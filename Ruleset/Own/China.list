@@ -8,7 +8,7 @@
 # USER-AGENT: 68
 # PROCESS-NAME: 47
 # TOTAL: 127664
-# UPDATED: 2026-12-09 18:54:52
+# UPDATED: 2026-12-10 10:47:14
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -1132,12 +1132,12 @@ USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 ############################################################# 这是第三条分割线 #############################################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-09T18:59:47.021Z
+# Last Updated: 2026-12-10T20:55:38.112Z
 # Size: 3865
 # License: CC BY-SA 2.0
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
-# $content-hash-v1$:gNaY2XR3_w4Gvdx4U_Ms2Bi7SFicDyU-ZV6B2lLApsE$
+# $content-hash-v1$:ndHMujQDGlBtpjwaL3Fe9KSHZH41n44IA79lVihRcoI$
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -4311,7 +4311,7 @@ IP-CIDR,203.107.20.0/22
 IP-CIDR,203.107.26.0/23
 IP-CIDR,203.107.28.0/22
 IP-CIDR,203.107.32.0/19
-IP-CIDR,203.107.70.0/24
+IP-CIDR,203.107.70.0/23
 IP-CIDR,203.107.72.0/21
 IP-CIDR,203.107.80.0/21
 IP-CIDR,203.107.96.0/23
