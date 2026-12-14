@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Stream Services: All
-# Last Updated: 2026-11-30T09:44:05.577Z
-# Size: 336
+# Last Updated: 2026-12-14T09:38:09.358Z
+# Size: 339
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -30,6 +30,7 @@
 # - HBO Asia
 # - Himalaya FM
 # - Hulu
+# - Hulu Japan
 # - HWTV
 # - iQiYi Global
 # - ITV
@@ -67,7 +68,7 @@
 # - YouTube
 # - YouTube Music
 #
-# $content-hash-v1$:lM7KlfVZFV1vvG55vt6WoLvq5NscabKNatDSEpQF7V8$
+# $content-hash-v1$:2MvMYFpapL4x0va40f1N1knjXeYc_GiS9Xu-lo8HXcA$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,iq.com
@@ -79,6 +80,7 @@ DOMAIN-SUFFIX,5itv.tv
 DOMAIN-SUFFIX,dmm.com
 DOMAIN-SUFFIX,fox.com
 DOMAIN-SUFFIX,hbo.com
+DOMAIN-SUFFIX,hulu.jp
 DOMAIN-SUFFIX,hulu.tv
 DOMAIN-SUFFIX,hulu.us
 DOMAIN-SUFFIX,itv.com
@@ -127,6 +129,7 @@ DOMAIN-SUFFIX,deezer.com
 DOMAIN-SUFFIX,dssott.com
 DOMAIN-SUFFIX,fanfox.net
 DOMAIN-SUFFIX,foxdcg.com
+DOMAIN-SUFFIX,happyon.jp
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbonow.com
 DOMAIN-SUFFIX,huluim.com
@@ -195,6 +198,7 @@ DOMAIN-SUFFIX,encoretvb.com
 DOMAIN-SUFFIX,ext-twitch.tv
 DOMAIN-SUFFIX,hbogoasia.com
 DOMAIN-SUFFIX,hbomaxcdn.com
+DOMAIN-SUFFIX,hjholdings.jp
 DOMAIN-SUFFIX,ibytedtos.com
 DOMAIN-SUFFIX,indaznlab.com
 DOMAIN-SUFFIX,mytvsuper.com
