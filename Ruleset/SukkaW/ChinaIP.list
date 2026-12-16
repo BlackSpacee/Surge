@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-15T13:17:03.952Z
+# Last Updated: 2026-12-16T08:01:14.114Z
 # Size: 3865
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
 #
-# $content-hash-v1$:r0IjA-R6ZaZkjzMnbk8_ItJb3v4ZGQnzZ_20HScYwOg$
+# $content-hash-v1$:3i7i4P3skdT1n8TpRVXJHkgylnXZ0DvWzVyjlSb31_8$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,1.1.8.0/24
@@ -565,7 +565,6 @@ IP-CIDR,59.111.18.0/23
 IP-CIDR,59.111.21.0/24
 IP-CIDR,59.111.22.0/24
 IP-CIDR,59.111.24.0/22
-IP-CIDR,59.111.32.0/24
 IP-CIDR,59.111.35.0/24
 IP-CIDR,59.111.40.0/21
 IP-CIDR,59.111.64.0/19
@@ -1326,7 +1325,7 @@ IP-CIDR,103.240.124.0/22
 IP-CIDR,103.240.244.0/22
 IP-CIDR,103.241.95.0/24
 IP-CIDR,103.241.220.0/22
-IP-CIDR,103.242.128.0/24
+IP-CIDR,103.242.128.0/23
 IP-CIDR,103.242.168.0/23
 IP-CIDR,103.242.172.0/22
 IP-CIDR,103.242.212.0/22
@@ -2998,6 +2997,7 @@ IP-CIDR,202.170.216.0/21
 IP-CIDR,202.173.8.0/22
 IP-CIDR,202.173.14.0/23
 IP-CIDR,202.173.224.0/19
+IP-CIDR,202.179.240.0/20
 IP-CIDR,202.181.28.0/24
 IP-CIDR,202.181.120.0/21
 IP-CIDR,202.189.3.0/24
