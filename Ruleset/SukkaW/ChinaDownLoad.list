@@ -1,16 +1,15 @@
 #########################################
 # Sukka's Ruleset - Direct Rules
-# Last Updated: 2026-11-30T09:44:05.969Z
-# Size: 224
+# Last Updated: 2026-12-17T15:29:00.519Z
+# Size: 219
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains domains and process that should not be proxied.
 #
-# $content-hash-v1$:k_VDhd7lzP38uH5wgC3z4_VE71RUvCu6sVENtqwDeYU$
+# $content-hash-v1$:piYTExLdIm0MYkGC2FdC-yZATuwpC_lerQidLXpsumk$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,m2m
 DOMAIN-SUFFIX,home
@@ -185,53 +184,49 @@ DOMAIN-SUFFIX,classix-unlimited.co.uk
 DOMAIN,instant.arubanetworks.com
 DOMAIN,setmeup.arubanetworks.com
 DOMAIN-KEYWORD,cnki.net
-DOMAIN-KEYWORD,wanfangdata
-DOMAIN-KEYWORD,pkulaw
-DOMAIN-KEYWORD,westlawchina
-DOMAIN-KEYWORD,readcube
-DOMAIN-KEYWORD,sciencedirect
-DOMAIN-KEYWORD,elsevier
 DOMAIN-KEYWORD,deepdyve
 DOMAIN-KEYWORD,els-cdn
+DOMAIN-KEYWORD,elsevier
+DOMAIN-KEYWORD,pkulaw
+DOMAIN-KEYWORD,readcube
+DOMAIN-KEYWORD,sciencedirect
+DOMAIN-KEYWORD,wanfangdata
+DOMAIN-KEYWORD,westlawchina
 USER-AGENT,%E8%BF%85%E9%9B%B7
-PROCESS-NAME,v2ray
-PROCESS-NAME,xray
-PROCESS-NAME,ss-local
-PROCESS-NAME,clash
+PROCESS-NAME,BaiduNetdisk_mac
+PROCESS-NAME,BitComet
 PROCESS-NAME,ClashX
-PROCESS-NAME,trojan
-PROCESS-NAME,trojan-go
-PROCESS-NAME,privoxy
-PROCESS-NAME,cloudflared
-PROCESS-NAME,aria2c
-PROCESS-NAME,fdm
+PROCESS-NAME,DownloadService
 PROCESS-NAME,Folx
+PROCESS-NAME,LocalSend
+PROCESS-NAME,Logi Options
+PROCESS-NAME,Logi Options Daemon
 PROCESS-NAME,NetTransport
+PROCESS-NAME,SunloginClient_Desktop
+PROCESS-NAME,SunloginClient_Helper
 PROCESS-NAME,Thunder
 PROCESS-NAME,ThunderVIP
 PROCESS-NAME,Transmission
-PROCESS-NAME,transmission-daemon
-PROCESS-NAME,transmission-qt
-PROCESS-NAME,BitComet
-PROCESS-NAME,uTorrent
-PROCESS-NAME,qbittorrent*
-PROCESS-NAME,DownloadService
-PROCESS-NAME,qBittorrent
-PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,UUBooster
 PROCESS-NAME,WebTorrent
 PROCESS-NAME,WebTorrent Helper
 PROCESS-NAME,amuled
-PROCESS-NAME,LocalSend
-PROCESS-NAME,UUBooster
-PROCESS-NAME,tailscaled
+PROCESS-NAME,aria2c
+PROCESS-NAME,clash
+PROCESS-NAME,cloudflared
+PROCESS-NAME,fdm
 PROCESS-NAME,parsecd
-PROCESS-NAME,SunloginClient_Desktop
-PROCESS-NAME,SunloginClient_Helper
-PROCESS-NAME,BaiduNetdisk_mac
-PROCESS-NAME,Logi Options
-PROCESS-NAME,Logi Options Daemon
-#
-#
-#
-#
+PROCESS-NAME,privoxy
+PROCESS-NAME,qBittorrent
+PROCESS-NAME,qbittorrent*
+PROCESS-NAME,qbittorrent-nox
+PROCESS-NAME,ss-local
+PROCESS-NAME,tailscaled
+PROCESS-NAME,transmission-daemon
+PROCESS-NAME,transmission-qt
+PROCESS-NAME,trojan
+PROCESS-NAME,trojan-go
+PROCESS-NAME,uTorrent
+PROCESS-NAME,v2ray
+PROCESS-NAME,xray
 ################## EOF ##################

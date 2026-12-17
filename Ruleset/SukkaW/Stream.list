@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Stream Services: All
-# Last Updated: 2026-12-14T09:38:09.358Z
-# Size: 339
+# Last Updated: 2026-12-17T15:29:00.172Z
+# Size: 338
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -68,9 +68,8 @@
 # - YouTube
 # - YouTube Music
 #
-# $content-hash-v1$:2MvMYFpapL4x0va40f1N1knjXeYc_GiS9Xu-lo8HXcA$
+# $content-hash-v1$:z7ey5J40qnjQMZsK6h3qN3MWodcHRHtIGZqfsp90WeM$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN-SUFFIX,iq.com
 DOMAIN-SUFFIX,kfs.io
 DOMAIN-SUFFIX,my5.tv
@@ -332,81 +331,81 @@ DOMAIN,upos-bstar1-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,dca-ll-livedazn-dznlivejp.s.llnwi.net
 DOMAIN,chuangcachecdnoversea-tw.inter.ptqy.gitv.tv
 DOMAIN,44wilhpljf.execute-api.ap-southeast-1.amazonaws.com
-DOMAIN-KEYWORD,avoddashs
-DOMAIN-KEYWORD,bbcfmt
-DOMAIN-KEYWORD,uk-live
-DOMAIN-KEYWORD,voddazn
-DOMAIN-KEYWORD,jooxweb-api
-DOMAIN-KEYWORD,nowtv100
-DOMAIN-KEYWORD,rthklive
-DOMAIN-KEYWORD,netflixdnstest
-DOMAIN-KEYWORD,dualstack.apiproxy-
-DOMAIN-KEYWORD,dualstack.ichnaea-web-
-DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
 DOMAIN-KEYWORD,-spotify-com
 DOMAIN-KEYWORD,-tiktokcdn-com
+DOMAIN-KEYWORD,apiproxy-device-prod-nlb-
+DOMAIN-KEYWORD,avoddashs
+DOMAIN-KEYWORD,bbcfmt
+DOMAIN-KEYWORD,dualstack.apiproxy-
+DOMAIN-KEYWORD,dualstack.ichnaea-web-
+DOMAIN-KEYWORD,jooxweb-api
+DOMAIN-KEYWORD,netflixdnstest
+DOMAIN-KEYWORD,nowtv100
+DOMAIN-KEYWORD,rthklive
 DOMAIN-KEYWORD,tvbanywhere
+DOMAIN-KEYWORD,uk-live
+DOMAIN-KEYWORD,voddazn
+USER-AGENT,*Spotify*
 USER-AGENT,AbemaTV*
-USER-AGENT,InstantVideo.US*
-USER-AGENT,Prime Video*
 USER-AGENT,All4*
-USER-AGENT,AppleTV*
-USER-AGENT,com.apple.tv*
 USER-AGENT,Anime*
+USER-AGENT,AppleTV*
+USER-AGENT,Argo*
 USER-AGENT,BBCiPlayer*
 USER-AGENT,DAZN*
+USER-AGENT,DPlus*
 USER-AGENT,Deezer*
 USER-AGENT,Disney+*
-USER-AGENT,DPlus*
-USER-AGENT,discovery+*
-USER-AGENT,encoreTVB*
-USER-AGENT,TVer-Release*
 USER-AGENT,FOX NOW*
 USER-AGENT,FOXPlus*
 USER-AGENT,HBO NOW*
 USER-AGENT,HBOMAX*
+USER-AGENT,HWTVMobile*
 USER-AGENT,Himalaya*
 USER-AGENT,Hulu*
-USER-AGENT,HWTVMobile*
 USER-AGENT,ITV_Player*
+USER-AGENT,InstantVideo.US*
 USER-AGENT,JOOX*
-USER-AGENT,WeMusic*
-USER-AGENT,com.kktv.ios.kktv*
 USER-AGENT,KKTV*
 USER-AGENT,LINE TV*
 USER-AGENT,My5*
-USER-AGENT,mytv*
-USER-AGENT,Argo*
 USER-AGENT,Naver TV*
 USER-AGENT,Niconico*
 USER-AGENT,Overcast*
-USER-AGENT,PPlus*
 USER-AGENT,PBS*
-USER-AGENT,PeacockMobile*
+USER-AGENT,PPlus*
 USER-AGENT,Pandora*
+USER-AGENT,PeacockMobile*
+USER-AGENT,Prime Video*
 USER-AGENT,SoundCloud*
-USER-AGENT,*Spotify*
-USER-AGENT,TaiwanGood*
 USER-AGENT,TIDAL*
+USER-AGENT,TVer-Release*
+USER-AGENT,TaiwanGood*
 USER-AGENT,TikTok*
 USER-AGENT,Viu*
+USER-AGENT,WeMusic*
 USER-AGENT,WeTV*
-USER-AGENT,com.google.ios.youtube*
 USER-AGENT,YouTube*
-USER-AGENT,com.google.ios.youtubemusic*
 USER-AGENT,YouTubeMusic*
+USER-AGENT,com.apple.tv*
+USER-AGENT,com.google.ios.youtube*
+USER-AGENT,com.google.ios.youtubemusic*
+USER-AGENT,com.kktv.ios.kktv*
+USER-AGENT,discovery+*
+USER-AGENT,encoreTVB*
+USER-AGENT,mytv*
 PROCESS-NAME,com.amazon.avod.thirdpartyclient
-PROCESS-NAME,tv
-PROCESS-NAME,music
 PROCESS-NAME,com.bstar.intl
+PROCESS-NAME,com.hktve.viutv
 PROCESS-NAME,com.hulu.plus
-PROCESS-NAME,com.tencent.ibg.joox
 PROCESS-NAME,com.linecorp.linetv
 PROCESS-NAME,com.netflix.mediaclient
+PROCESS-NAME,com.tencent.ibg.joox
 PROCESS-NAME,com.twgood.android
-PROCESS-NAME,tv.twitch.android.app
 PROCESS-NAME,com.viu.pad
 PROCESS-NAME,com.viu.phone
 PROCESS-NAME,com.vuclip.viu
-PROCESS-NAME,com.hktve.viutv
+PROCESS-NAME,music
+PROCESS-NAME,tv
+PROCESS-NAME,tv.twitch.android.app
 ################## EOF ##################

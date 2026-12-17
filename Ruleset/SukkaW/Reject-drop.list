@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Anti Bogus Domain
-# Last Updated: 2026-12-13T06:50:18.315Z
-# Size: 781
+# Last Updated: 2026-12-17T15:29:07.038Z
+# Size: 780
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -34,9 +34,8 @@
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 #
-# $content-hash-v1$:InTl-FJXDGOwMdGmOw-H8U0_BvQnXSg5LzptlibEkfk$
+# $content-hash-v1$:69nkUh82Aeu-ETsk9Cf_6cEnQQ0-9gflXOfc3rTRiuw$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,10.72.25.0/24,no-resolve
 IP-CIDR,39.107.15.115/32,no-resolve
 IP-CIDR,47.89.59.182/32,no-resolve
@@ -800,21 +799,21 @@ IP-CIDR,222.221.5.204/32
 IP-CIDR,222.221.5.252/31
 IP-CIDR,223.29.226.200/32
 IP-CIDR,223.82.248.117/32
-IP-CIDR6,2001:240:bb5f:1980:0:1:80b:ad00/128
-IP-CIDR6,2001:240:bb46:8267:0:1:dae1:f840/128
-IP-ASN,1012
+IP-CIDR6,2001:240:bb46:8267::1:dae1:f840/128
+IP-CIDR6,2001:240:bb5f:1980::1:80b:ad00/128
 IP-ASN,945
-IP-ASN,401111
-IP-ASN,62853
-IP-ASN,7719
-IP-ASN,54625
-IP-ASN,7257
-IP-ASN,18044
-IP-ASN,62489
+IP-ASN,1012
 IP-ASN,5111
-IP-ASN,14651
+IP-ASN,7257
 IP-ASN,7480
-IP-ASN,61302
+IP-ASN,7719
+IP-ASN,14651
+IP-ASN,18044
+IP-ASN,54625
 IP-ASN,60539
 IP-ASN,60842
+IP-ASN,61302
+IP-ASN,62489
+IP-ASN,62853
+IP-ASN,401111
 ################## EOF ##################
