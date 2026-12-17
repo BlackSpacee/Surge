@@ -1,7 +1,7 @@
 #########################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-16T16:00:02.058Z
-# Size: 3856
+# Last Updated: 2026-12-17T11:42:48.701Z
+# Size: 3854
 # License: CC BY-SA 2.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -9,7 +9,7 @@
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
 #
-# $content-hash-v1$:52yenoOiQvp1M1q9YL4DPsYhWl-HTKmb9nAVZG3OKMI$
+# $content-hash-v1$:IDfg-i6Im96WxoKDByWXPo5JKFI0IJ5M5Rgaxksx938$
 #########################################
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 IP-CIDR,1.1.8.0/24
@@ -679,8 +679,7 @@ IP-CIDR,101.34.0.0/15
 IP-CIDR,101.36.64.0/20
 IP-CIDR,101.36.128.0/17
 IP-CIDR,101.37.0.0/16
-IP-CIDR,101.39.0.0/16
-IP-CIDR,101.40.0.0/16
+IP-CIDR,101.39.224.0/20
 IP-CIDR,101.42.0.0/15
 IP-CIDR,101.49.148.0/23
 IP-CIDR,101.49.206.0/23
@@ -3462,7 +3461,6 @@ IP-CIDR,211.154.128.0/17
 IP-CIDR,211.155.16.0/20
 IP-CIDR,211.155.32.0/19
 IP-CIDR,211.155.80.0/20
-IP-CIDR,211.155.128.0/19
 IP-CIDR,211.155.160.0/20
 IP-CIDR,211.155.176.0/22
 IP-CIDR,211.155.184.0/21
