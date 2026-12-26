@@ -1,14 +1,14 @@
 # NAME: China
 # DOMAIN: 343
-# DOMAIN-SUFFIX: 110730
+# DOMAIN-SUFFIX: 110731
 # DOMAIN-KEYWORD: 36
 # IP-ASN: 1
-# IP-CIDR: 12127
+# IP-CIDR: 12128
 # IP-CIDR6: 4312
 # USER-AGENT: 68
 # PROCESS-NAME: 47
-# TOTAL: 127664
-# UPDATED: 2026-12-26 13:31:01
+# TOTAL: 127666
+# UPDATED: 2026-12-26 20:46:58
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -248,10 +248,10 @@ PROCESS-NAME,v2ray
 PROCESS-NAME,xray
 ############################################################# 这是第二条分割线 #############################################################
 # Sukka's Ruleset - Domestic Domains
-# Last Updated: 2026-12-23T08:22:26.171Z
-# Size: 881
+# Last Updated: 2026-12-26T15:44:36.710Z
+# Size: 883
 # This file contains known addresses that are avaliable in the Mainland China.
-# $content-hash-v1$:29g_gqWOdudfuDBfjDpRBU71GO_dFJPsrMzidGElJiM$
+# $content-hash-v1$:9kCld5VnbFL0QyMjsB1musxTjqME5ygVvF9KYua1NVs$
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -692,6 +692,7 @@ DOMAIN-SUFFIX,sinajs.com
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,sohucs.com
 DOMAIN-SUFFIX,soulapp.cn
+DOMAIN-SUFFIX,ssrcdn.com
 DOMAIN-SUFFIX,suning.com
 DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,taobao.com
@@ -797,6 +798,7 @@ DOMAIN-SUFFIX,kdslife.com
 DOMAIN-SUFFIX,keepcdn.com
 DOMAIN,kms.03k.org
 DOMAIN-SUFFIX,ksosoft.com
+DOMAIN-SUFFIX,kuaishou.cn
 DOMAIN-SUFFIX,kwaicdn.com
 DOMAIN-SUFFIX,landian.vip
 DOMAIN-SUFFIX,leetcode.cn
@@ -1134,12 +1136,12 @@ USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 ############################################################# 这是第三条分割线 #############################################################
 # Sukka's Ruleset - Mainland China IPv4 CIDR
-# Last Updated: 2026-12-25T21:56:13.367Z
-# Size: 3865
+# Last Updated: 2026-12-26T20:50:17.037Z
+# Size: 3866
 # License: CC BY-SA 2.0
 # This file contains data from:
 #   - https://chnroutes2.cdn.skk.moe/chnroutes.txt
-# $content-hash-v1$:Y_AcIBFhs4vvVeo0KoINPyeMIjvetrOZZYIx59J5ysk$
+# $content-hash-v1$:XozDqRZkH6zms1r0rPQnkg9iYUCtuKmrI5_EI_-2EbI$
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.2.4.0/24
 IP-CIDR,1.8.1.0/24
@@ -3845,6 +3847,7 @@ IP-CIDR,163.204.0.0/16
 IP-CIDR,163.227.40.0/23
 IP-CIDR,163.228.0.0/16
 IP-CIDR,163.244.246.0/24
+IP-CIDR,165.99.4.0/24
 IP-CIDR,165.101.70.0/24
 IP-CIDR,166.111.0.0/16
 IP-CIDR,167.139.0.0/16
@@ -114645,7 +114648,6 @@ DOMAIN-SUFFIX,siozqkt.com
 DOMAIN-SUFFIX,smsvifv.com
 DOMAIN-SUFFIX,srcqeece.com
 DOMAIN-SUFFIX,ssixvo9gaybkp5.com
-DOMAIN-SUFFIX,ssrcdn.com
 DOMAIN-SUFFIX,ssscdn.com
 DOMAIN-SUFFIX,stozxmveui4pvr.com
 DOMAIN-SUFFIX,sturmdcp.com
