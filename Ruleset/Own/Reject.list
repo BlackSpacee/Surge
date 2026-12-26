@@ -1,13 +1,13 @@
 # NAME: Reject
 # AND: 1
-# DOMAIN: 1331
-# DOMAIN-SUFFIX: 6528
+# DOMAIN: 1345
+# DOMAIN-SUFFIX: 6530
 # DOMAIN-KEYWORD: 170
 # IP-CIDR: 72
 # IP-CIDR6: 5
 # URL-REGEX: 3
-# TOTAL: 8110
-# UPDATED: 2026-12-26 06:41:14
+# TOTAL: 8126
+# UPDATED: 2026-12-26 13:31:01
 
 # 2024-08-14 16:05
 # ======= A ======= #
@@ -1896,7 +1896,7 @@ IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 ################## EOF ##################
 ############################################################# 这是第五条分割线 #############################################################
 # 规则名称: Reject
-# 规则统计: 7638
+# 规则统计: 7654
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
 DOMAIN,1500026601.vodplayer.wxamedia.com
@@ -1921,6 +1921,7 @@ DOMAIN,ad.doubleclick.net
 DOMAIN,ad.duoduo.link
 DOMAIN,ad.gameley.com
 DOMAIN,ad.maoyan.com
+DOMAIN,ad.nbxskeji.com
 DOMAIN,ad.partner.gifshow.com
 DOMAIN,ad.player.baidu.com
 DOMAIN,ad.qq.com
@@ -2133,10 +2134,12 @@ DOMAIN,business-api.tiktok.com
 DOMAIN,c.bidtoolads.com
 DOMAIN,c.etoolads.cn
 DOMAIN,c.evidon.com
+DOMAIN,c.gdt.qq.com
 DOMAIN,c.gj.qq.com
 DOMAIN,c.kuaiduizuoye.com
 DOMAIN,c.sayhi.360.cn
 DOMAIN,c2.gdt.qq.com
+DOMAIN,c3.gdt.qq.com
 DOMAIN,canvas-cdn.gdt.qq.com
 DOMAIN,catalog.fjwhcbsh.com
 DOMAIN,cbjs.baidu.com
@@ -2494,6 +2497,7 @@ DOMAIN,qzs.gdtimg.com
 DOMAIN,recmd-cmp.hismarttv.com
 DOMAIN,recommend-drcn.hms.dbankcloud.cn
 DOMAIN,report.dxunion.cn
+DOMAIN,report.shunchangzhixing.com
 DOMAIN,report.tencentmusic.com
 DOMAIN,report.tv.kohesport.qq.com
 DOMAIN,res.hubcloud.com.cn
@@ -2522,6 +2526,7 @@ DOMAIN,samsungads.com
 DOMAIN,saxysec.com
 DOMAIN,scs.openspeech.cn
 DOMAIN,sdk-ab-config.qquanquan.com
+DOMAIN,sdk-adx.shanghailingye.cn
 DOMAIN,sdk-cache.video.ptqy.gitv.tv
 DOMAIN,sdk-track.66mobi.com
 DOMAIN,sdk.1rtb.net
@@ -2543,6 +2548,7 @@ DOMAIN,sdkconf.avlyun.com
 DOMAIN,sdkconfig.ad.intl.xiaomi.com
 DOMAIN,sdkconfig.play.aiseet.atianqi.com
 DOMAIN,sdkconfig.video.qq.com
+DOMAIN,sdkg.fancyapi.com
 DOMAIN,sdklog.zhangyuyidong.cn
 DOMAIN,sdkoptedge.chinanetcenter.com
 DOMAIN,sdkreport.e.qq.com
@@ -2560,6 +2566,7 @@ DOMAIN,service.changhong.upgrade2.huan.tv
 DOMAIN,service.vmos.cn
 DOMAIN,sf16-static.i18n-pglstatp.com
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
+DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
 DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
@@ -2580,6 +2587,7 @@ DOMAIN,stat.dongqiudi.com
 DOMAIN,stat.y.qq.com
 DOMAIN,static-s.iqiyi.com
 DOMAIN,static.ads-twitter.com
+DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
 DOMAIN,stats.wp.com
 DOMAIN,statsigapi.net
@@ -2617,6 +2625,7 @@ DOMAIN,tj.b.qq.com
 DOMAIN,tj.video.qq.com
 DOMAIN,tk.anythinktech.com
 DOMAIN,tk.statisticslinks.com
+DOMAIN,tm.sigmob.cn
 DOMAIN,tmfmazu-wangka.m.qq.com
 DOMAIN,tmfmazu.m.qq.com
 DOMAIN,tmfsdk.m.qq.com
@@ -2651,6 +2660,7 @@ DOMAIN,tracker.gitee.com
 DOMAIN,tracking-adnet.vivo.com.cn
 DOMAIN,tracking.miui.com
 DOMAIN,tracking.rus.miui.com
+DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tvapp.hpplay.cn
 DOMAIN,tvuser-ch.cedock.com
@@ -2666,6 +2676,7 @@ DOMAIN,udcm.yahoo.com
 DOMAIN,uedas.qidian.com
 DOMAIN,uhabo.com
 DOMAIN,ulog-sdk.gifshow.com
+DOMAIN,ulog-sdk.ksapisrv.com
 DOMAIN,ulogjs.gifshow.com
 DOMAIN,ulogs.umeng.com
 DOMAIN,ulogs.umengcloud.com
@@ -2674,6 +2685,7 @@ DOMAIN,umengjmacs.m.taobao.com
 DOMAIN,umini.shujupie.com
 DOMAIN,union-mlog.bigda.com
 DOMAIN,union-record.oss-cn-zhangjiakou.aliyuncs.com
+DOMAIN,union.eff.qq.com
 DOMAIN,unityads.unity3d.com
 DOMAIN,upc.zztfly.com
 DOMAIN,update.avlyun.sec.miui.com
@@ -2687,6 +2699,7 @@ DOMAIN,utoken.umeng.com
 DOMAIN,v.110route.cn
 DOMAIN,v.adintl.cn
 DOMAIN,v.adx.hubcloud.com.cn
+DOMAIN,v.gdt.qq.com
 DOMAIN,v1-ad.video.yximgs.com
 DOMAIN,v2-ad.video.yximgs.com
 DOMAIN,v2-api-channel-launcher.hismarttv.com
@@ -2695,6 +2708,7 @@ DOMAIN,v2.reachmax.cn
 DOMAIN,v2mi.gdt.qq.com
 DOMAIN,v3-ad.video.yximgs.com
 DOMAIN,v3.gdt.qq.com
+DOMAIN,v3mi.gdt.qq.com
 DOMAIN,vd6.l.qq.com
 DOMAIN,vi.l.qq.com
 DOMAIN,video-ad.sm.cn
@@ -4842,6 +4856,7 @@ DOMAIN-SUFFIX,fa7z99cnam.com
 DOMAIN-SUFFIX,fadrvppkhuhdhs.com
 DOMAIN-SUFFIX,fagmiethe.com
 DOMAIN-SUFFIX,falsehood67.top
+DOMAIN-SUFFIX,fancyapi.com
 DOMAIN-SUFFIX,fanyi100.com.cn
 DOMAIN-SUFFIX,faoda4xd2.com
 DOMAIN-SUFFIX,farm-cn.plista.com
@@ -6508,6 +6523,7 @@ DOMAIN-SUFFIX,pfh01c50p.com
 DOMAIN-SUFFIX,pfk94y5ke.com
 DOMAIN-SUFFIX,pg-ad-b1.nosdn.127.net
 DOMAIN-SUFFIX,pgiguiqult.com
+DOMAIN-SUFFIX,pglstatp-toutiao.com
 DOMAIN-SUFFIX,phampheane.com
 DOMAIN-SUFFIX,phbyrmvjn.icu
 DOMAIN-SUFFIX,phikondzio.com
