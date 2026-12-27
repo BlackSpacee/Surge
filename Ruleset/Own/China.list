@@ -1,14 +1,14 @@
 # NAME: China
-# DOMAIN: 343
-# DOMAIN-SUFFIX: 110731
+# DOMAIN: 346
+# DOMAIN-SUFFIX: 110764
 # DOMAIN-KEYWORD: 36
 # IP-ASN: 1
 # IP-CIDR: 12128
 # IP-CIDR6: 4312
 # USER-AGENT: 68
 # PROCESS-NAME: 47
-# TOTAL: 127666
-# UPDATED: 2026-12-27 05:37:40
+# TOTAL: 127702
+# UPDATED: 2026-12-27 13:21:00
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -248,10 +248,10 @@ PROCESS-NAME,v2ray
 PROCESS-NAME,xray
 ############################################################# 这是第二条分割线 #############################################################
 # Sukka's Ruleset - Domestic Domains
-# Last Updated: 2026-12-26T15:44:36.710Z
-# Size: 883
+# Last Updated: 2026-12-27T10:35:04.729Z
+# Size: 928
 # This file contains known addresses that are avaliable in the Mainland China.
-# $content-hash-v1$:9kCld5VnbFL0QyMjsB1musxTjqME5ygVvF9KYua1NVs$
+# $content-hash-v1$:ANhRr3pb8auRBbkNuJ823iXX6yCHTB4GSNNgfx-z1BM$
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -396,6 +396,7 @@ DOMAIN-SUFFIX,honor.cn
 DOMAIN-SUFFIX,hupu.com
 DOMAIN-SUFFIX,huya.com
 DOMAIN-SUFFIX,hwht.com
+DOMAIN-SUFFIX,hycdn.cn
 DOMAIN-SUFFIX,infoq.cn
 DOMAIN-SUFFIX,ipip.net
 DOMAIN-SUFFIX,jb51.net
@@ -493,6 +494,7 @@ DOMAIN-SUFFIX,huawei.cn
 DOMAIN-SUFFIX,huxiu.com
 DOMAIN-SUFFIX,hwccpc.cn
 DOMAIN-SUFFIX,hwwt8.com
+DOMAIN-SUFFIX,hycdn.com
 DOMAIN-SUFFIX,iciba.com
 DOMAIN-SUFFIX,ifeng.com
 DOMAIN-SUFFIX,ip138.com
@@ -573,6 +575,8 @@ DOMAIN-SUFFIX,zjcdn.com
 DOMAIN-SUFFIX,115cdn.com
 DOMAIN-SUFFIX,115cdn.net
 DOMAIN-SUFFIX,115img.com
+DOMAIN-SUFFIX,123684.com
+DOMAIN-SUFFIX,123865.com
 DOMAIN-SUFFIX,123pan.com
 DOMAIN-SUFFIX,163yun.com
 DOMAIN-SUFFIX,360doc.com
@@ -812,6 +816,7 @@ DOMAIN-SUFFIX,meituan.net
 DOMAIN-SUFFIX,mojicdn.com
 DOMAIN-SUFFIX,myzaker.com
 DOMAIN-SUFFIX,netease.com
+DOMAIN-SUFFIX,nexitech.cn
 DOMAIN-SUFFIX,oneplus.net
 DOMAIN-SUFFIX,oppopay.com
 DOMAIN-SUFFIX,opposhop.cn
@@ -845,6 +850,7 @@ DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,alibtrip.com
 DOMAIN-SUFFIX,aligames.com
 DOMAIN-SUFFIX,aliyuncs.com
+DOMAIN-SUFFIX,allawnfs.com
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,baidubce.com
 DOMAIN-SUFFIX,baidubcr.com
@@ -867,6 +873,7 @@ DOMAIN-SUFFIX,cmbchina.com
 DOMAIN-SUFFIX,cmfchina.com
 DOMAIN-SUFFIX,dangdang.com
 DOMAIN-SUFFIX,dbankcdn.com
+DOMAIN-SUFFIX,dbankedge.cn
 DOMAIN-SUFFIX,dcarlive.com
 DOMAIN-SUFFIX,dianping.com
 DOMAIN-SUFFIX,dingtalk.com
@@ -934,6 +941,7 @@ DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,alikunlun.com
 DOMAIN-SUFFIX,alikunlun.net
 DOMAIN-SUFFIX,alipaydev.com
+DOMAIN-SUFFIX,allawnofs.com
 DOMAIN-SUFFIX,assets.msn.cn
 DOMAIN-SUFFIX,bilicomic.com
 DOMAIN-SUFFIX,bilivideo.com
@@ -944,10 +952,12 @@ DOMAIN-SUFFIX,bytegoofy.com
 DOMAIN-SUFFIX,caiyunapp.com
 DOMAIN-SUFFIX,caiyuncdn.com
 DOMAIN-SUFFIX,camera360.com
+DOMAIN-SUFFIX,cds.apple.com
 DOMAIN-SUFFIX,chaoxingv.com
 DOMAIN-SUFFIX,chazidian.com
 DOMAIN-SUFFIX,chinalive.com
 DOMAIN-SUFFIX,cloudglab.com
+DOMAIN-SUFFIX,dbankedge.net
 DOMAIN-SUFFIX,didialift.com
 DOMAIN-SUFFIX,dl.eccdnx.com
 DOMAIN-SUFFIX,docschina.org
@@ -974,6 +984,7 @@ DOMAIN-SUFFIX,livechina.com
 DOMAIN-SUFFIX,meitudata.com
 DOMAIN-SUFFIX,meitustat.com
 DOMAIN-SUFFIX,meixincdn.com
+DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,migucloud.com
 DOMAIN-SUFFIX,miguvideo.com
 DOMAIN-SUFFIX,miot-spec.org
@@ -1027,6 +1038,7 @@ DOMAIN-SUFFIX,icourse163.org
 DOMAIN-SUFFIX,kuaishouzt.com
 DOMAIN-SUFFIX,leleketang.com
 DOMAIN,lv.queniujq.cn
+DOMAIN-SUFFIX,mesu.apple.com
 DOMAIN-SUFFIX,oneplusbbs.com
 DOMAIN-SUFFIX,onlinedown.com
 DOMAIN-SUFFIX,openinstall.io
@@ -1065,8 +1077,10 @@ DOMAIN-SUFFIX,laiqukankan.com
 DOMAIN-SUFFIX,landiannews.com
 DOMAIN-SUFFIX,leetcode-cn.com
 DOMAIN-SUFFIX,oceanengine.com
+DOMAIN-SUFFIX,oscdn.apple.com
 DOMAIN-SUFFIX,steam.ksyna.com
 DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,swcdn.apple.com
 DOMAIN-SUFFIX,taopiaopiao.com
 DOMAIN-SUFFIX,toutiaopage.com
 DOMAIN-SUFFIX,xiaoaisound.com
@@ -1085,6 +1099,7 @@ DOMAIN-SUFFIX,officewebapps.cn
 DOMAIN-SUFFIX,realmemobile.com
 DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,steam.clngaa.com
+DOMAIN-SUFFIX,swdist.apple.com
 DOMAIN-SUFFIX,tencent-cloud.cn
 DOMAIN-SUFFIX,tencentmusic.com
 DOMAIN-SUFFIX,toutiaocloud.com
@@ -1108,6 +1123,7 @@ DOMAIN-SUFFIX,tencent-cloud.com
 DOMAIN-SUFFIX,tencent-cloud.net
 DOMAIN-SUFFIX,toutiaostatic.com
 DOMAIN,app.jianguoyun.com
+DOMAIN-SUFFIX,appldnld.apple.com
 DOMAIN-SUFFIX,chinanetcenter.com
 DOMAIN-SUFFIX,dl.pinyuncloud.com
 DOMAIN-SUFFIX,heytapdownload.com
@@ -1117,19 +1133,48 @@ DOMAIN-SUFFIX,alibabachengdun.com
 DOMAIN-SUFFIX,anticheatexpert.com
 DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
+DOMAIN-SUFFIX,cdsassets.apple.com
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,luckincoffeecdn.com
 DOMAIN,ocsp.globalsign.com
+DOMAIN-SUFFIX,swcdn.g.aaplimg.com
+DOMAIN-SUFFIX,aod.itunes.apple.com
+DOMAIN,autopatchcn.bhsr.com
 DOMAIN,comet.jianguoyun.com
 DOMAIN,ocsp2.globalsign.com
+DOMAIN-SUFFIX,adcdownload.apple.com
+DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com
+DOMAIN-SUFFIX,download.parallels.cn
+DOMAIN-SUFFIX,mvod.itunes.apple.com
+DOMAIN-SUFFIX,updates.cdn-apple.com
 DOMAIN-SUFFIX,alibabausercontent.com
+DOMAIN-SUFFIX,appldnld.g.aaplimg.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN,gstore.val.manlaxy.com
 DOMAIN,media.cdn.queniuqe.com
+DOMAIN-SUFFIX,b.c2r.ts.cdn.office.net
 DOMAIN,cdnstatic.tencentcs.com
+DOMAIN-SUFFIX,f.c2r.ts.cdn.office.net
+DOMAIN,mirrors.huaweicloud.com
+DOMAIN-SUFFIX,officecdn.microsoft.com
+DOMAIN-SUFFIX,storeedge.microsoft.com
+DOMAIN-SUFFIX,iosapps.itunes.apple.com
+DOMAIN-SUFFIX,osxapps.itunes.apple.com
+DOMAIN,autopatchcn.juequling.com
+DOMAIN-SUFFIX,devstreaming-cdn.apple.com
+DOMAIN-SUFFIX,download.windowsupdate.com
+DOMAIN-SUFFIX,officecdnmac.microsoft.com
+DOMAIN-SUFFIX,updates-http.cdn-apple.com
+DOMAIN-SUFFIX,download.prss.microsoft.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
 DOMAIN,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
+DOMAIN-SUFFIX,download.developer.apple.com
+DOMAIN-SUFFIX,downloads.prss.microsoft.com
+DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com
+DOMAIN-SUFFIX,streamingaudio.itunes.apple.com
+DOMAIN-SUFFIX,download.visualstudio.microsoft.com
 DOMAIN-WILDCARD,qhimgs?.com
 USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
@@ -5122,7 +5167,6 @@ DOMAIN-SUFFIX,unrealengine.com
 DOMAIN-SUFFIX,huaweicloud.com
 DOMAIN-SUFFIX,huaweishop.net
 # Heytap
-DOMAIN-SUFFIX,allawnfs.com
 DOMAIN-SUFFIX,allawno.com
 DOMAIN-SUFFIX,allawntech.com
 # Iflytek 科大讯飞
@@ -10938,13 +10982,11 @@ DOMAIN-SUFFIX,123652.com
 DOMAIN-SUFFIX,12365auto.com
 DOMAIN-SUFFIX,12366.net
 DOMAIN-SUFFIX,12366cn.com
-DOMAIN-SUFFIX,123684.com
 DOMAIN-SUFFIX,12369zb.com
 DOMAIN-SUFFIX,123773.com
 DOMAIN-SUFFIX,123795.com
 DOMAIN-SUFFIX,123842.com
 DOMAIN-SUFFIX,123860.com
-DOMAIN-SUFFIX,123865.com
 DOMAIN-SUFFIX,123888222.com
 DOMAIN-SUFFIX,123912.com
 DOMAIN-SUFFIX,123952.com
@@ -35040,7 +35082,6 @@ DOMAIN-SUFFIX,dbankcloud.asia
 DOMAIN-SUFFIX,dbankcloud.eu
 DOMAIN-SUFFIX,dbankcloud.ru
 DOMAIN-SUFFIX,dbankedge.asia
-DOMAIN-SUFFIX,dbankedge.net
 DOMAIN-SUFFIX,dbanote.com
 DOMAIN-SUFFIX,dbaobao.com
 DOMAIN-SUFFIX,dbatmb.com
@@ -37162,7 +37203,6 @@ DOMAIN-SUFFIX,downjoy.com
 DOMAIN-SUFFIX,downke.com
 DOMAIN-SUFFIX,downkr.com
 DOMAIN-SUFFIX,downkuai.com
-DOMAIN-SUFFIX,download.visualstudio.microsoft.com
 DOMAIN-SUFFIX,downloads.ltd
 DOMAIN-SUFFIX,downok.com
 DOMAIN-SUFFIX,downos.com
@@ -54807,7 +54847,6 @@ DOMAIN-SUFFIX,hybssy.com
 DOMAIN-SUFFIX,hyc.com
 DOMAIN-SUFFIX,hyccw.com
 DOMAIN-SUFFIX,hycdn.cc
-DOMAIN-SUFFIX,hycdn.com
 DOMAIN-SUFFIX,hycet.com
 DOMAIN-SUFFIX,hycfw.com
 DOMAIN-SUFFIX,hycgy.com
@@ -70211,7 +70250,6 @@ DOMAIN-SUFFIX,mhwmm.com
 DOMAIN-SUFFIX,mhwy2.com
 DOMAIN-SUFFIX,mhxk.com
 DOMAIN-SUFFIX,mhxzhkl.com
-DOMAIN-SUFFIX,mhystatic.com
 DOMAIN-SUFFIX,mhyun.net
 DOMAIN-SUFFIX,mhzd.cc
 DOMAIN-SUFFIX,mhzd.net
@@ -75163,7 +75201,6 @@ DOMAIN-SUFFIX,officeaid.com
 DOMAIN-SUFFIX,officeaid02.com
 DOMAIN-SUFFIX,officebai.com
 DOMAIN-SUFFIX,officebay.net
-DOMAIN-SUFFIX,officecdn.microsoft.com
 DOMAIN-SUFFIX,officectrl.com
 DOMAIN-SUFFIX,officemkt.download.prss.microsoft.com
 DOMAIN-SUFFIX,officemktuat.download.prss.microsoft.com
@@ -88557,7 +88594,6 @@ DOMAIN-SUFFIX,storcezon.com
 DOMAIN-SUFFIX,store12.com
 DOMAIN-SUFFIX,storeapi.net
 DOMAIN-SUFFIX,storecorefulfillment.download.prss.microsoft.com
-DOMAIN-SUFFIX,storeedge.microsoft.com
 DOMAIN-SUFFIX,storkapp.me
 DOMAIN-SUFFIX,stormorai.com
 DOMAIN-SUFFIX,story520.com
