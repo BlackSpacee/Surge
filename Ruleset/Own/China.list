@@ -1,5 +1,5 @@
 # NAME: China
-# DOMAIN: 346
+# DOMAIN: 347
 # DOMAIN-SUFFIX: 110764
 # DOMAIN-KEYWORD: 36
 # IP-ASN: 1
@@ -7,8 +7,8 @@
 # IP-CIDR6: 4312
 # USER-AGENT: 68
 # PROCESS-NAME: 47
-# TOTAL: 127696
-# UPDATED: 2026-12-30 13:53:52
+# TOTAL: 127697
+# UPDATED: 2026-12-30 21:58:49
 
 #########################################
 # Sukka's Ruleset - LAN
@@ -248,10 +248,10 @@ PROCESS-NAME,v2ray
 PROCESS-NAME,xray
 ############################################################# 这是第二条分割线 #############################################################
 # Sukka's Ruleset - Domestic Domains
-# Last Updated: 2026-12-27T10:35:04.729Z
-# Size: 928
+# Last Updated: 2026-12-30T15:43:53.543Z
+# Size: 933
 # This file contains known addresses that are avaliable in the Mainland China.
-# $content-hash-v1$:ANhRr3pb8auRBbkNuJ823iXX6yCHTB4GSNNgfx-z1BM$
+# $content-hash-v1$:mrJ8VT-IwMoFJ9JRab8vwSF8ATBlDBJdoFpHAYFkOqg$
 DOMAIN-SUFFIX,3.cn
 DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,t.cn
@@ -633,8 +633,10 @@ DOMAIN-SUFFIX,hc-cdn.com
 DOMAIN-SUFFIX,hemaos.com
 DOMAIN-SUFFIX,heytap.com
 DOMAIN-SUFFIX,huawei.com
+DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,huolala.cn
 DOMAIN-SUFFIX,hwccpc.com
+DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hwtrip.com
 DOMAIN,i.dell.com
 DOMAIN-SUFFIX,ipanda.com
@@ -1034,6 +1036,7 @@ DOMAIN-SUFFIX,fqnovelpic.com
 DOMAIN-SUFFIX,guoguo-app.com
 DOMAIN-SUFFIX,heytapmobi.com
 DOMAIN-SUFFIX,hihonorcdn.com
+DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,icourse163.org
 DOMAIN-SUFFIX,kuaishouzt.com
 DOMAIN-SUFFIX,leleketang.com
@@ -1086,6 +1089,7 @@ DOMAIN-SUFFIX,toutiaopage.com
 DOMAIN-SUFFIX,xiaoaisound.com
 DOMAIN-SUFFIX,xiaohongshu.com
 DOMAIN-SUFFIX,aicoinstorge.com
+DOMAIN,api.deepseek.com
 DOMAIN-SUFFIX,baiducontent.com
 DOMAIN-SUFFIX,byted-static.com
 DOMAIN-SUFFIX,cailianpress.com
@@ -1119,6 +1123,7 @@ DOMAIN-SUFFIX,dl.bscstorage.net
 DOMAIN-SUFFIX,fengkongcloud.com
 DOMAIN-SUFFIX,huoshanstatic.com
 DOMAIN-SUFFIX,pphimalayanrt.com
+DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,tencent-cloud.com
 DOMAIN-SUFFIX,tencent-cloud.net
 DOMAIN-SUFFIX,toutiaostatic.com
@@ -7640,7 +7645,6 @@ DOMAIN-SUFFIX,secec.com
 DOMAIN-SUFFIX,sencdn.com
 DOMAIN-SUFFIX,seniverse.com
 DOMAIN-SUFFIX,senlinjimore.com
-DOMAIN-SUFFIX,servicewechat.com
 DOMAIN-SUFFIX,sf-airlines.com
 DOMAIN-SUFFIX,sf-cityrush.com
 DOMAIN-SUFFIX,sf-financial.com
@@ -53951,7 +53955,6 @@ DOMAIN-SUFFIX,huazhiweilai.com
 DOMAIN-SUFFIX,huazhixingchina.com
 DOMAIN-SUFFIX,huazhongcar.com
 DOMAIN-SUFFIX,huazhongcnc.com
-DOMAIN-SUFFIX,huazhu.com
 DOMAIN-SUFFIX,huazhuanapp.com
 DOMAIN-SUFFIX,huazhuangshi.net
 DOMAIN-SUFFIX,huazhucorp.com
@@ -54617,7 +54620,6 @@ DOMAIN-SUFFIX,hwjyw.com
 DOMAIN-SUFFIX,hwlifting.com
 DOMAIN-SUFFIX,hwlpz.com
 DOMAIN-SUFFIX,hwoled.com
-DOMAIN-SUFFIX,hworld.com
 DOMAIN-SUFFIX,hwpan.com
 DOMAIN-SUFFIX,hwrecruit.com
 DOMAIN-SUFFIX,hwsupplychain.com
@@ -54926,7 +54928,6 @@ DOMAIN-SUFFIX,hypefolio.com
 DOMAIN-SUFFIX,hypefolio.net
 DOMAIN-SUFFIX,hyper.sh
 DOMAIN-SUFFIX,hypercachenet.com
-DOMAIN-SUFFIX,hypergryph.com
 DOMAIN-SUFFIX,hypergryph.net
 DOMAIN-SUFFIX,hypersilicon.com
 DOMAIN-SUFFIX,hyperstrong.com
