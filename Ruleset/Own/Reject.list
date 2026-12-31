@@ -1,13 +1,13 @@
 # NAME: Reject
 # AND: 1
-# DOMAIN: 1362
+# DOMAIN: 1373
 # DOMAIN-SUFFIX: 6530
 # DOMAIN-KEYWORD: 170
 # IP-CIDR: 72
 # IP-CIDR6: 5
 # URL-REGEX: 3
-# TOTAL: 8143
-# UPDATED: 2026-12-31 07:28:16
+# TOTAL: 8154
+# UPDATED: 2026-12-31 13:55:27
 
 # 2024-08-14 16:05
 # ======= A ======= #
@@ -1896,7 +1896,7 @@ IP-CIDR6,240e:928:1400:10::25/128,no-resolve
 ################## EOF ##################
 ############################################################# 这是第五条分割线 #############################################################
 # 规则名称: Reject
-# 规则统计: 7672
+# 规则统计: 7683
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
 DOMAIN,1500026601.vodplayer.wxamedia.com
@@ -2123,6 +2123,7 @@ DOMAIN,bianxian.com
 DOMAIN,bid.shanghailingye.cn
 DOMAIN,bj-td-menta-01-callback.advlion.com
 DOMAIN,bj.ad.track.66mobi.com
+DOMAIN,bjuser.jpush.cn
 DOMAIN,books-analytics-events.apple.com
 DOMAIN,boost-cmp.hismarttv.com
 DOMAIN,bootrealtime.uve.weibo.com
@@ -2157,6 +2158,8 @@ DOMAIN,cdn.hpplay.com.cn
 DOMAIN,cdn.iads.unitychina.cn
 DOMAIN,cdn.liftoff-creatives.io
 DOMAIN,cdn.ynuf.aliapp.org
+DOMAIN,ce3e75d5-ipv6.jpush.cn
+DOMAIN,ce3e75d5.jpush.cn
 DOMAIN,cfg.imtt.qq.com
 DOMAIN,chat1.jd.com
 DOMAIN,cheka.biz.weibo.com
@@ -2183,6 +2186,7 @@ DOMAIN,commercial.shouji.360.cn
 DOMAIN,conf.hpplay.cn
 DOMAIN,config.chsmarttv.com
 DOMAIN,config.inmobi.com
+DOMAIN,config.jpush.cn
 DOMAIN,config.unityads.unity3d.com
 DOMAIN,cpc-service-square.aiclk.com
 DOMAIN,cpro.baidustatic.com
@@ -2291,6 +2295,7 @@ DOMAIN,ifacelog.iqiyi.com
 DOMAIN,ifs.tanx.com
 DOMAIN,ii.gdt.qq.com
 DOMAIN,im-x.jd.com
+DOMAIN,im64.jpush.cn
 DOMAIN,image-ad.sm.cn
 DOMAIN,image.hpplay.cn
 DOMAIN,images.outbrainimg.com
@@ -2312,9 +2317,7 @@ DOMAIN,ipv4.kkmh.com
 DOMAIN,irc.qubiankeji.com
 DOMAIN,ixav-cse.avlyun.com
 DOMAIN,iyfbodn.com
-DOMAIN,jiguang.cn
 DOMAIN,jp.ad.gameley.com
-DOMAIN,jpush.cn
 DOMAIN,jpush.html5.qq.com
 DOMAIN,jpush.io
 DOMAIN,jswebcollects.kugou.com
@@ -2525,6 +2528,7 @@ DOMAIN,rt.applvn.com
 DOMAIN,rtb.adxsenmeng.com
 DOMAIN,rtb.voiceads.cn
 DOMAIN,s.amazon-adsystem.com
+DOMAIN,s.jpush.cn
 DOMAIN,s1.cdn-sg.advlion.com
 DOMAIN,s8t.teads.tv
 DOMAIN,saas.hpplay.cn
@@ -2584,6 +2588,7 @@ DOMAIN,shihuo-new.log.shihuocdn.cn
 DOMAIN,shihuo.log.shihuocdn.cn
 DOMAIN,shouji.sogou.com
 DOMAIN,sigmob.com
+DOMAIN,sis-ipv6.jpush.cn
 DOMAIN,skdisplay.jd.com
 DOMAIN,sl.hpplay.cn
 DOMAIN,slb-p2p.vcloud.ks-live.com
@@ -2594,6 +2599,8 @@ DOMAIN,sms.ads.oppomobile.com
 DOMAIN,sngmta.qq.com
 DOMAIN,snowflake.qq.com
 DOMAIN,ssapi.anythinktech.com
+DOMAIN,ssp-sdk-api.jiguang.cn
+DOMAIN,ssp-sdk-status.jiguang.cn
 DOMAIN,ssp.cloooud.com
 DOMAIN,staging-notify.sec.miui.com
 DOMAIN,stat.dongqiudi.com
@@ -2602,6 +2609,8 @@ DOMAIN,static-s.iqiyi.com
 DOMAIN,static.ads-twitter.com
 DOMAIN,static.fancyapi.com
 DOMAIN,statichf.shihuocdn.cn
+DOMAIN,stats-ipv6.jpush.cn
+DOMAIN,stats.jpush.cn
 DOMAIN,stats.wp.com
 DOMAIN,statsigapi.net
 DOMAIN,stg-data.ads.heytapmobi.com
@@ -2674,6 +2683,7 @@ DOMAIN,tracker.gitee.com
 DOMAIN,tracking-adnet.vivo.com.cn
 DOMAIN,tracking.miui.com
 DOMAIN,tracking.rus.miui.com
+DOMAIN,tsis.jpush.cn
 DOMAIN,tstatic.66mobi.com
 DOMAIN,tuiguang.meitu.com
 DOMAIN,tvapp.hpplay.cn
@@ -2708,6 +2718,7 @@ DOMAIN,update0.aiclk.com
 DOMAIN,upgrade-update.hismarttv.com
 DOMAIN,uranus.jd.com
 DOMAIN,us.l.qq.com
+DOMAIN,user.jpush.cn
 DOMAIN,usr-api.aiclk.com
 DOMAIN,utoken.umeng.com
 DOMAIN,v.110route.cn
